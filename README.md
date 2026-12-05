@@ -1,6 +1,6 @@
-# SMB3 World 1-1 — partial Famicom Disk System port
+# SMB3FDS — partial Famicom Disk System port
 
-`smb3_1-1.fds` is a single-sided FDS disk image (65,516 bytes incl. 16-byte header) that boots straight into
+`smb3.fds` is a single-sided FDS disk image (65,516 bytes incl. 16-byte header) that boots straight into
 World 1-1 (no title screen). It was generated from the public disassembly
 <https://github.com/captainsouthbird/smb3>; no ROM is needed (the repo ships its graphics as PCX).
 
@@ -50,7 +50,7 @@ World 1-1 (no title screen). It was generated from the public disassembly
 Needs cc65 (`ca65`/`ld65`), Python 3 with Pillow and py65, and NESASM only for the one-time asset pipeline.
 Paths in the scripts are hard-coded to the sandbox layout (`/home/claude/...`); edit them for your machine.
 1. `pipeline/`: assemble the disassembly with NESASM, run `extract11.py` and `attr.py` (produces `level11.json`, `attr11.json`).
-2. `./build.sh` -> extracts physics, builds assets, assembles, links, packs `build/smb3_1-1.fds`.
+2. `./build.sh` -> extracts physics, builds assets, assembles, links, packs `build/smb3.fds`.
 3. `python3 tools/test_fds_layout.py build/smb3_1-1.fds` -> checks the BIOS approval file and boot-file ordering.
 
 ## Legal note
