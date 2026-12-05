@@ -1,4 +1,4 @@
-# SMB3FDS — partial Famicom Disk System port
+# SMB3FDS — SMB3 port to FDS
 
 `smb3.fds` is a single-sided FDS disk image (65,516 bytes incl. 16-byte header) that boots straight into
 World 1-1 (no title screen). It was generated from the public disassembly
